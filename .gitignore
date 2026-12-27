@@ -1,0 +1,18 @@
+﻿# Laravel
+backend/.env
+backend/vendor/
+backend/storage/logs/*
+backend/bootstrap/cache/*
+backend/database/*.sqlite
+
+# Vue
+frontend/.env
+frontend/.env.*
+frontend/node_modules/
+frontend/dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

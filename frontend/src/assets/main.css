@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #0f172a;
+  background: #f1f5f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f1f5f9;
+}
+
+body {
+  margin: 0;
+  min-width: 1024px;
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  transition:
+    color 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease,
+    opacity 150ms ease;
+}
+
+button:not(:disabled),
+select:not(:disabled) {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 8mm;
+  }
+
+  html,
+  body {
+    min-width: 0 !important;
+    min-height: 0 !important;
+    background: white !important;
+    color: black !important;
+    font-size: 10px !important;
+  }
+
+  .app-sidebar,
+  .app-header,
+  .no-print,
+  .print-hidden {
+    display: none !important;
+  }
+
+  .app-shell,
+  .app-content {
+    width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .invoice-print {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .invoice-print header {
+    padding: 8px 12px !important;
+    background: white !important;
+    color: black !important;
+  }
+
+  .invoice-print .invoice-section {
+    padding: 8px 12px !important;
+  }
+
+  .invoice-print table {
+    width: 100% !important;
+    font-size: 9px !important;
+  }
+
+  .invoice-print th,
+  .invoice-print td {
+    padding: 4px 5px !important;
+  }
+
+  .invoice-print tr {
+    break-inside: avoid;
+  }
+
+  .payment-history {
+    display: none !important;
+  }
+
+  .signature-space {
+    height: 28px !important;
+  }
+
+  a {
+    color: black !important;
+    text-decoration: none !important;
+  }
+}
